@@ -1,0 +1,516 @@
+{
+  "source_page": "https://giggy.ai/docs/guides/tts-stt-price-latency-benchmark",
+  "compare_tts_page": "https://giggy.ai/compare/cheapest-text-to-speech-api",
+  "compare_stt_page": "https://giggy.ai/compare/cheapest-speech-to-text-api",
+  "pricing_page": "https://giggy.ai/pricing",
+  "updated": "2026-12-18",
+  "tts_pricing": {
+    "checked": "ElevenLabs, OpenAI, Deepgram, Google, Amazon and Azure checked November 11, 2026; DeepInfra and deAPI December 2; Fish October 20; Inworld December 16; Cartesia and MiniMax October 13. Speechify, Rime (estimated from per-minute rates), IBM and DeepInfra Chatterbox checked December 5, 2026.",
+    "rows": [
+      {
+        "provider": "Fish Audio",
+        "model": "S2.1 Pro",
+        "usd_per_1m_chars": 15,
+        "source": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+      },
+      {
+        "provider": "Inworld",
+        "model": "Realtime TTS-2",
+        "usd_per_1m_chars": 20,
+        "source": "https://inworld.ai/pricing"
+      },
+      {
+        "provider": "Inworld",
+        "model": "Realtime TTS-2 Flash",
+        "usd_per_1m_chars": 15,
+        "source": "https://inworld.ai/pricing"
+      },
+      {
+        "provider": "Cartesia",
+        "model": "Sonic-3.6 · Scale overage",
+        "usd_per_1m_chars": 38,
+        "source": "https://www.cartesia.ai/pricing"
+      },
+      {
+        "provider": "ElevenLabs",
+        "model": "Flash v2.5",
+        "usd_per_1m_chars": 40,
+        "source": "https://elevenlabs.io/pricing/api"
+      },
+      {
+        "provider": "ElevenLabs",
+        "model": "Multilingual v2 / v3 / v4",
+        "usd_per_1m_chars": 80,
+        "source": "https://elevenlabs.io/pricing/api"
+      },
+      {
+        "provider": "Amazon",
+        "model": "Polly Generative",
+        "usd_per_1m_chars": 30,
+        "source": "https://aws.amazon.com/polly/pricing/"
+      },
+      {
+        "provider": "Deepgram",
+        "model": "Aura-2",
+        "usd_per_1m_chars": 30,
+        "source": "https://deepgram.com/pricing"
+      },
+      {
+        "provider": "Google",
+        "model": "Chirp 3: HD",
+        "usd_per_1m_chars": 30,
+        "source": "https://cloud.google.com/text-to-speech/pricing"
+      },
+      {
+        "provider": "MiniMax",
+        "model": "Speech 2.8 HD",
+        "usd_per_1m_chars": 100,
+        "source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "tts-1",
+        "usd_per_1m_chars": 15,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "tts-1-hd",
+        "usd_per_1m_chars": 30,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "provider": "Azure",
+        "model": "Neural TTS",
+        "usd_per_1m_chars": 15,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/speech/"
+      },
+      {
+        "provider": "DeepInfra",
+        "model": "Kokoro-82M",
+        "usd_per_1m_chars": 0.99,
+        "source": "https://deepinfra.com/hexgrad/Kokoro-82M"
+      },
+      {
+        "provider": "deAPI",
+        "model": "Kokoro",
+        "usd_per_1m_chars": 0.77,
+        "source": "https://deapi.ai/compare/text-to-speech-api-pricing"
+      },
+      {
+        "provider": "Speechify",
+        "model": "Simba 3.0 / 3.2 · Scale plan",
+        "usd_per_1m_chars": 6,
+        "source": "https://speechify.ai/"
+      },
+      {
+        "provider": "Speechify",
+        "model": "Simba 3.5 · Scale plan",
+        "usd_per_1m_chars": 10,
+        "source": "https://speechify.ai/"
+      },
+      {
+        "provider": "Rime",
+        "model": "Mist v3 · Flex (est. from $0.030/min at ~1K chars/min)",
+        "usd_per_1m_chars": 30,
+        "source": "https://rime.ai/pricing"
+      },
+      {
+        "provider": "Rime",
+        "model": "Coda v2 · Flex (est. from $0.050/min at ~1K chars/min)",
+        "usd_per_1m_chars": 50,
+        "source": "https://rime.ai/pricing"
+      },
+      {
+        "provider": "IBM",
+        "model": "Watson TTS Standard · from",
+        "usd_per_1m_chars": 20,
+        "source": "https://www.ibm.com/products/text-to-speech/pricing"
+      },
+      {
+        "provider": "DeepInfra",
+        "model": "Chatterbox Multilingual",
+        "usd_per_1m_chars": 1,
+        "source": "https://deepinfra.com/models/text-to-speech"
+      }
+    ]
+  },
+  "stt_recorded_pricing": {
+    "checked": "All recorded-audio prices checked November 11, 2026 on each provider's pricing page or official price API. AssemblyAI and Rev checked December 5, 2026; Groq checked December 16, 2026.",
+    "rows": [
+      {
+        "provider": "Groq",
+        "model": "Whisper Large v3 Turbo",
+        "usd_per_hour": 0.04,
+        "source": "https://groq.com/pricing"
+      },
+      {
+        "provider": "Groq",
+        "model": "Whisper Large v3",
+        "usd_per_hour": 0.111,
+        "source": "https://groq.com/pricing"
+      },
+      {
+        "provider": "AssemblyAI",
+        "model": "Universal-2",
+        "usd_per_hour": 0.15,
+        "source": "https://www.assemblyai.com/pricing"
+      },
+      {
+        "provider": "AssemblyAI",
+        "model": "AssemblyAI-STT-3.7",
+        "usd_per_hour": 0.21,
+        "source": "https://www.assemblyai.com/pricing"
+      },
+      {
+        "provider": "ElevenLabs",
+        "model": "Scribe v3",
+        "usd_per_hour": 0.2,
+        "source": "https://elevenlabs.io/pricing/api"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "gpt-4o-mini-transcribe",
+        "usd_per_hour": 0.18,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "Whisper / gpt-4o-transcribe",
+        "usd_per_hour": 0.36,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "provider": "Deepgram",
+        "model": "Nova-3 · Pre-recorded",
+        "usd_per_hour": 0.258,
+        "source": "https://deepgram.com/pricing"
+      },
+      {
+        "provider": "Deepgram",
+        "model": "Nova-3 Multilingual · Pre-recorded",
+        "usd_per_hour": 0.312,
+        "source": "https://deepgram.com/pricing"
+      },
+      {
+        "provider": "Google Cloud",
+        "model": "Speech-to-Text V2 · Dynamic batch",
+        "usd_per_hour": 0.18,
+        "source": "https://cloud.google.com/speech-to-text/pricing"
+      },
+      {
+        "provider": "Amazon",
+        "model": "Transcribe · Standard batch",
+        "usd_per_hour": 0.36,
+        "source": "https://aws.amazon.com/transcribe/pricing/"
+      },
+      {
+        "provider": "Azure",
+        "model": "Speech · Batch transcription",
+        "usd_per_hour": 0.18,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/speech/"
+      },
+      {
+        "provider": "Rev",
+        "model": "Reverb · English",
+        "usd_per_hour": 0.2,
+        "source": "https://www.rev.ai/pricing"
+      },
+      {
+        "provider": "Rev",
+        "model": "Reverb · Foreign language",
+        "usd_per_hour": 0.3,
+        "source": "https://www.rev.ai/pricing"
+      },
+      {
+        "provider": "Rev",
+        "model": "Whisper Large · English",
+        "usd_per_hour": 0.3,
+        "source": "https://www.rev.ai/pricing"
+      }
+    ]
+  },
+  "stt_streaming_pricing": {
+    "checked": "ElevenLabs, OpenAI, Deepgram, Google, Amazon and Azure checked November 11, 2026; AssemblyAI December 5, 2026; Speechmatics October 8; Soniox token-based estimate October 20.",
+    "rows": [
+      {
+        "provider": "Soniox",
+        "model": "stt-rt-v5 · Streaming (est.)",
+        "usd_per_hour": 0.12,
+        "source": "https://soniox.com/pricing"
+      },
+      {
+        "provider": "ElevenLabs",
+        "model": "Scribe v2 Realtime",
+        "usd_per_hour": 0.22,
+        "source": "https://elevenlabs.io/pricing/api"
+      },
+      {
+        "provider": "Speechmatics",
+        "model": "Real-time Enhanced",
+        "usd_per_hour": 0.43,
+        "source": "https://www.speechmatics.com/pricing"
+      },
+      {
+        "provider": "AssemblyAI",
+        "model": "AssemblyAI-STT-3.7-Realtime",
+        "usd_per_hour": 0.3,
+        "source": "https://www.assemblyai.com/pricing"
+      },
+      {
+        "provider": "AssemblyAI",
+        "model": "Universal-3.6 Pro Realtime",
+        "usd_per_hour": 0.45,
+        "source": "https://www.assemblyai.com/pricing"
+      },
+      {
+        "provider": "Deepgram",
+        "model": "Flux Multilingual · Streaming",
+        "usd_per_hour": 0.46799999999999997,
+        "source": "https://deepgram.com/pricing"
+      },
+      {
+        "provider": "Amazon",
+        "model": "Transcribe · Standard Streaming",
+        "usd_per_hour": 0.6,
+        "source": "https://aws.amazon.com/transcribe/pricing/"
+      },
+      {
+        "provider": "Google Cloud",
+        "model": "Chirp 3 · Streaming",
+        "usd_per_hour": 0.96,
+        "source": "https://cloud.google.com/speech-to-text/pricing"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "GPT-Live-Transcribe",
+        "usd_per_hour": 1.02,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "provider": "Azure",
+        "model": "Speech · Standard realtime",
+        "usd_per_hour": 1,
+        "source": "https://azure.microsoft.com/en-us/pricing/details/speech/"
+      },
+      {
+        "provider": "Speechmatics",
+        "model": "Linden-1 · Agent STT",
+        "usd_per_hour": 0.3,
+        "source": "https://www.speechmatics.com/voice-agents"
+      },
+      {
+        "provider": "Deepgram",
+        "model": "Nova-3 · English streaming",
+        "usd_per_hour": 0.462,
+        "source": "https://deepgram.com/pricing"
+      },
+      {
+        "provider": "Google Cloud",
+        "model": "Gemini 3.5 Transcribe Live (est.)",
+        "usd_per_hour": 0.5355000000000001,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      },
+      {
+        "provider": "OpenAI",
+        "model": "GPT-4o Transcribe (est.)",
+        "usd_per_hour": 0.36,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ]
+  },
+  "tts_intelligibility": [
+    {
+      "key": "arabic",
+      "language": "Arabic",
+      "metric": "WER",
+      "giggy_streaming": 4.1969828410846715,
+      "minimax_speech_02_hd": 1.665,
+      "elevenlabs_multilingual_v2": 1.666
+    },
+    {
+      "key": "cantonese",
+      "language": "Cantonese",
+      "metric": "CER",
+      "giggy_streaming": 23.931756493614063,
+      "minimax_speech_02_hd": 34.111,
+      "elevenlabs_multilingual_v2": 51.513
+    },
+    {
+      "key": "chinese",
+      "language": "Chinese",
+      "metric": "CER",
+      "giggy_streaming": 0.9046804327939371,
+      "minimax_speech_02_hd": 2.252,
+      "elevenlabs_multilingual_v2": 16.026
+    },
+    {
+      "key": "czech",
+      "language": "Czech",
+      "metric": "WER",
+      "giggy_streaming": 2.567948492033833,
+      "minimax_speech_02_hd": 3.875,
+      "elevenlabs_multilingual_v2": 2.108
+    },
+    {
+      "key": "dutch",
+      "language": "Dutch",
+      "metric": "WER",
+      "giggy_streaming": 0.8964726076741664,
+      "minimax_speech_02_hd": 1.143,
+      "elevenlabs_multilingual_v2": 0.803
+    },
+    {
+      "key": "english",
+      "language": "English",
+      "metric": "WER",
+      "giggy_streaming": 2.036126897698105,
+      "minimax_speech_02_hd": 2.164,
+      "elevenlabs_multilingual_v2": 2.339
+    },
+    {
+      "key": "finnish",
+      "language": "Finnish",
+      "metric": "WER",
+      "giggy_streaming": 3.393564355993687,
+      "minimax_speech_02_hd": 4.666,
+      "elevenlabs_multilingual_v2": 2.964
+    },
+    {
+      "key": "french",
+      "language": "French",
+      "metric": "WER",
+      "giggy_streaming": 3.5514168523649325,
+      "minimax_speech_02_hd": 4.099,
+      "elevenlabs_multilingual_v2": 5.216
+    },
+    {
+      "key": "german",
+      "language": "German",
+      "metric": "WER",
+      "giggy_streaming": 0.29344333209739215,
+      "minimax_speech_02_hd": 1.906,
+      "elevenlabs_multilingual_v2": 0.572
+    },
+    {
+      "key": "greek",
+      "language": "Greek",
+      "metric": "WER",
+      "giggy_streaming": 3.020521221552176,
+      "minimax_speech_02_hd": 2.016,
+      "elevenlabs_multilingual_v2": 0.991
+    },
+    {
+      "key": "hindi",
+      "language": "Hindi",
+      "metric": "WER",
+      "giggy_streaming": 16.221756842602513,
+      "minimax_speech_02_hd": 6.962,
+      "elevenlabs_multilingual_v2": 5.827
+    },
+    {
+      "key": "indonesian",
+      "language": "Indonesian",
+      "metric": "WER",
+      "giggy_streaming": 1.6004367536488278,
+      "minimax_speech_02_hd": 1.237,
+      "elevenlabs_multilingual_v2": 1.059
+    },
+    {
+      "key": "italian",
+      "language": "Italian",
+      "metric": "WER",
+      "giggy_streaming": 1.4284283189422269,
+      "minimax_speech_02_hd": 1.543,
+      "elevenlabs_multilingual_v2": 1.743
+    },
+    {
+      "key": "japanese",
+      "language": "Japanese",
+      "metric": "CER",
+      "giggy_streaming": 3.082662732474634,
+      "minimax_speech_02_hd": 3.519,
+      "elevenlabs_multilingual_v2": 10.646
+    },
+    {
+      "key": "korean",
+      "language": "Korean",
+      "metric": "WER",
+      "giggy_streaming": 12.230519987408533,
+      "minimax_speech_02_hd": 1.747,
+      "elevenlabs_multilingual_v2": 1.865
+    },
+    {
+      "key": "polish",
+      "language": "Polish",
+      "metric": "WER",
+      "giggy_streaming": 0.8372250628055581,
+      "minimax_speech_02_hd": 1.415,
+      "elevenlabs_multilingual_v2": 0.766
+    },
+    {
+      "key": "portuguese",
+      "language": "Portuguese",
+      "metric": "WER",
+      "giggy_streaming": 1.4738351065037025,
+      "minimax_speech_02_hd": 1.877,
+      "elevenlabs_multilingual_v2": 1.331
+    },
+    {
+      "key": "romanian",
+      "language": "Romanian",
+      "metric": "WER",
+      "giggy_streaming": 2.3215333237285036,
+      "minimax_speech_02_hd": 2.878,
+      "elevenlabs_multilingual_v2": 1.347
+    },
+    {
+      "key": "russian",
+      "language": "Russian",
+      "metric": "WER",
+      "giggy_streaming": 3.85056305923179,
+      "minimax_speech_02_hd": 4.281,
+      "elevenlabs_multilingual_v2": 3.878
+    },
+    {
+      "key": "spanish",
+      "language": "Spanish",
+      "metric": "WER",
+      "giggy_streaming": 1.0474179415355886,
+      "minimax_speech_02_hd": 1.029,
+      "elevenlabs_multilingual_v2": 1.084
+    },
+    {
+      "key": "thai",
+      "language": "Thai",
+      "metric": "CER",
+      "giggy_streaming": 2.478334157600059,
+      "minimax_speech_02_hd": 2.701,
+      "elevenlabs_multilingual_v2": 73.936
+    },
+    {
+      "key": "turkish",
+      "language": "Turkish",
+      "metric": "WER",
+      "giggy_streaming": 2.1255165156480946,
+      "minimax_speech_02_hd": 1.52,
+      "elevenlabs_multilingual_v2": 0.699
+    },
+    {
+      "key": "ukrainian",
+      "language": "Ukrainian",
+      "metric": "WER",
+      "giggy_streaming": 0.9655907817672523,
+      "minimax_speech_02_hd": 1.082,
+      "elevenlabs_multilingual_v2": 0.997
+    },
+    {
+      "key": "vietnamese",
+      "language": "Vietnamese",
+      "metric": "WER",
+      "giggy_streaming": 1.2206587145513312,
+      "minimax_speech_02_hd": 0.88,
+      "elevenlabs_multilingual_v2": 73.415
+    }
+  ]
+}
