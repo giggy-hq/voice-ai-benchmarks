@@ -1,4 +1,4 @@
-"language_key","language_label","metric","giggy_streaming","minimax_speech_02_hd","elevenlabs_multilingual_v2"
+"language_key","language_label","metric","giggy_streaming","minimax_speech_02_hd","elevenlabs_multilingual_v2","voice_name"
 "arabic","Arabic","WER","4.1969828410846715","1.665","1.666","ريم الزهراني"
 "cantonese","Cantonese","CER","23.931756493614063","34.111","51.513","林嘉儀"
 "chinese","Chinese","CER","0.9046804327939371","2.252","16.026","魏梦瑶"
