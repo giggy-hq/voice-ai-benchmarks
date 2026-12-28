@@ -1,0 +1,193 @@
+{
+  "generated_at_utc": "2026-12-28T07:51:34.218936+00:00",
+  "api_base_url": "https://api.giggy.ai",
+  "pricing_usd_per_1m_chars": {
+    "batch": 0.6,
+    "fast": 0.8
+  },
+  "parity_tests": [
+    {
+      "prompt_id": "en_literary_narration",
+      "language": "en",
+      "language_label": "English",
+      "voice": {
+        "id": "0004a630-3bbc-51aa-9820-f2ced00ba1ad",
+        "name": "Abigail Richardson"
+      },
+      "seed": 510001,
+      "text": "Before sunrise, the coastal train slowed along the stone viaduct while low mist drifted across the tidal flats and settled around the harbour pilings.",
+      "text_chars": 150,
+      "fast": {
+        "generation_uuid": "6aaf725c-8f55-58be-8286-156d4ec5dbcb",
+        "wall_clock_s": 29.031,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 2201,
+        "audio_bytes": 189165,
+        "duration_s": 9.46,
+        "sha256": "ed8362e0cf2935c7fe9e831a0d1f660db7f1961c4a5acb35b60524744c04332f",
+        "stt_transcript": "Before sunrise, the coastal train slowed along the stone viaduct while while low mist drifted across the tidal flats and settled around the harbor pilings.",
+        "roundtrip_wer_pct": 8.33
+      },
+      "batch": {
+        "generation_uuid": "e44e153a-fc02-525e-82e7-ab8cbc9b859e",
+        "wall_clock_s": 4.031,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 1151,
+        "audio_bytes": 189165,
+        "duration_s": 9.46,
+        "sha256": "ed8362e0cf2935c7fe9e831a0d1f660db7f1961c4a5acb35b60524744c04332f",
+        "stt_transcript": "Before sunrise, the coastal train slowed along the stone viaduct while while low mist drifted across the tidal flats and settled around the harbor pilings.",
+        "roundtrip_wer_pct": 8.33
+      },
+      "byte_identical": true,
+      "duration_diff_s": 0.0,
+      "wer_diff_pct": 0.0
+    },
+    {
+      "prompt_id": "en_technical_docs",
+      "language": "en",
+      "language_label": "English",
+      "voice": {
+        "id": "0004a630-3bbc-51aa-9820-f2ced00ba1ad",
+        "name": "Abigail Richardson"
+      },
+      "seed": 510002,
+      "text": "Configure the worker pool with a maximum concurrency of 16 jobs and a 300-second timeout. Responses return HTTP 202 with a Location header for asynchronous polling.",
+      "text_chars": 164,
+      "fast": {
+        "generation_uuid": "51d9c7c9-8298-57c3-829f-4e5c38ce4442",
+        "wall_clock_s": 3.89,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 1077,
+        "audio_bytes": 241485,
+        "duration_s": 12.07,
+        "sha256": "db6e8a63c474e12ffc07523ccfcc1c5e93eb174c1cd9144ab95d5a9cd333b62f",
+        "stt_transcript": "Configure the worker pool with a maximum concurrency of 16 jobs and a 300 second timeout. Responses return HTTP 202 with a location header for asynchronous polling.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "batch": {
+        "generation_uuid": "0bb263d6-d9d8-5a5c-8c5d-877162427bb5",
+        "wall_clock_s": 4.812,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 1718,
+        "audio_bytes": 241485,
+        "duration_s": 12.07,
+        "sha256": "db6e8a63c474e12ffc07523ccfcc1c5e93eb174c1cd9144ab95d5a9cd333b62f",
+        "stt_transcript": "Configure the worker pool with a maximum concurrency of 16 jobs and a 300 second timeout. Responses return HTTP 202 with a location header for asynchronous polling.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "byte_identical": true,
+      "duration_diff_s": 0.0,
+      "wer_diff_pct": 0.0
+    },
+    {
+      "prompt_id": "en_expressive_tags",
+      "language": "en",
+      "language_label": "English",
+      "voice": {
+        "id": "0004a630-3bbc-51aa-9820-f2ced00ba1ad",
+        "name": "Abigail Richardson"
+      },
+      "seed": 510003,
+      "text": "[matter_of_fact] The archive finished indexing overnight. [pause] Every chapter is now ready for review in the shared library.",
+      "text_chars": 126,
+      "fast": {
+        "generation_uuid": "06ba8239-35ce-5f0d-8f10-7c35cb0a2ae6",
+        "wall_clock_s": 9.422,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 933,
+        "audio_bytes": 136365,
+        "duration_s": 6.82,
+        "sha256": "9aede903103b38d9d4e30202c302bb4e4abd33e4b978082c05cf45cad0bdb299",
+        "stt_transcript": "The archive finished indexing overnight. Every chapter is now ready for review in the shared library.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "batch": {
+        "generation_uuid": "95e1345b-753c-5ba6-8d94-5764f7fa55f4",
+        "wall_clock_s": 9.687,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 649,
+        "audio_bytes": 136365,
+        "duration_s": 6.82,
+        "sha256": "9aede903103b38d9d4e30202c302bb4e4abd33e4b978082c05cf45cad0bdb299",
+        "stt_transcript": "The archive finished indexing overnight. Every chapter is now ready for review in the shared library.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "byte_identical": true,
+      "duration_diff_s": 0.0,
+      "wer_diff_pct": 0.0
+    },
+    {
+      "prompt_id": "es_narration",
+      "language": "es",
+      "language_label": "Spanish",
+      "voice": {
+        "id": "0004a630-3bbc-51aa-9820-f2ced00ba1ad",
+        "name": "Abigail Richardson"
+      },
+      "seed": 510004,
+      "text": "Al amanecer, el tren costero redujo la velocidad sobre el viaducto de piedra mientras la niebla cubría lentamente el puerto y las barcas amarradas.",
+      "text_chars": 147,
+      "fast": {
+        "generation_uuid": "98039ee3-8664-5c00-875d-f344a8837b5f",
+        "wall_clock_s": 5.359,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 1290,
+        "audio_bytes": 210285,
+        "duration_s": 10.51,
+        "sha256": "47d06961846c728fae25d96206d9f14ec33718c0a30bf56d368aeec89d2bbd1c",
+        "stt_transcript": "Al amanecer, el tren costero redujo la velocidad sobre el viaducto de piedra mientras la niebla cubría lentamente el puerto y las barcas amarradas.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "batch": {
+        "generation_uuid": "a7caabe6-ead6-5497-82cf-dce00395ba97",
+        "wall_clock_s": 4.031,
+        "queue_elapsed_ms": 0,
+        "inference_elapsed_ms": 261,
+        "audio_bytes": 210285,
+        "duration_s": 10.51,
+        "sha256": "47d06961846c728fae25d96206d9f14ec33718c0a30bf56d368aeec89d2bbd1c",
+        "stt_transcript": "Al amanecer, el tren costero redujo la velocidad sobre el viaducto de piedra mientras la niebla cubría lentamente el puerto y las barcas amarradas.",
+        "roundtrip_wer_pct": 0.0
+      },
+      "byte_identical": true,
+      "duration_diff_s": 0.0,
+      "wer_diff_pct": 0.0
+    }
+  ],
+  "size_ladder_batch_runs": [
+    {
+      "generation_uuid": "cadfca71-cad9-56aa-8d86-8f6e1814e824",
+      "text_chars": 248,
+      "wall_clock_s": 6.171,
+      "queue_elapsed_ms": 0,
+      "inference_elapsed_ms": 2594,
+      "audio_bytes": 325485,
+      "duration_s": 16.27,
+      "status": "completed",
+      "cost_usd_at_0_60_per_m": 0.000149
+    },
+    {
+      "generation_uuid": "e3976459-9f44-5cf9-83f3-7ee6ee129077",
+      "text_chars": 1998,
+      "wall_clock_s": 13.797,
+      "queue_elapsed_ms": 0,
+      "inference_elapsed_ms": 8445,
+      "audio_bytes": 2561805,
+      "duration_s": 128.09,
+      "status": "completed",
+      "cost_usd_at_0_60_per_m": 0.001199
+    },
+    {
+      "generation_uuid": "53ea8b7f-46d9-5ebb-8177-170047d45e3b",
+      "text_chars": 9997,
+      "wall_clock_s": 109.156,
+      "queue_elapsed_ms": 0,
+      "inference_elapsed_ms": 57146,
+      "audio_bytes": 12913965,
+      "duration_s": 645.7,
+      "status": "completed",
+      "cost_usd_at_0_60_per_m": 0.005998
+    }
+  ]
+}

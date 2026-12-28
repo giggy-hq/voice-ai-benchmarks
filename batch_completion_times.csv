@@ -1,0 +1,4 @@
+size_bucket,runs_completed,runs_failed,avg_chars,p50_wall_clock_s,p90_wall_clock_s,p95_wall_clock_s,max_wall_clock_s,last_run_utc
+<500 chars,5,0,167,4.81,8.28,8.98,9.69,2026-12-28T07:49:29.408761+00:00
+"500-1,999 chars",1,0,1998,13.8,13.8,13.8,13.8,2026-12-28T07:49:43.753111+00:00
+"5,000-20,000 chars",1,0,9997,109.16,109.16,109.16,109.16,2026-12-28T07:51:33.509406+00:00

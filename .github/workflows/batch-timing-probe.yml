@@ -1,0 +1,43 @@
+name: Batch TTS Live Completion-Time Probe
+
+on:
+  schedule:
+    # Every 6 hours UTC — logs real wall-clock completion times for public verification.
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run live Batch TTS completion-time probe
+        env:
+          GIGGY_API_KEY: ${{ secrets.GIGGY_API_KEY }}
+        run: |
+          if [ -z "$GIGGY_API_KEY" ]; then
+            echo "GIGGY_API_KEY secret is not configured; skipping live probe."
+            exit 0
+          fi
+          python scripts/benchmark_batch.py --mode probe
+
+      - name: Commit updated timing logs
+        run: |
+          git config user.name "giggy-benchmark-bot"
+          git config user.email "bot@giggy.ai"
+          git add batch_tts_runs.jsonl batch_completion_times.csv README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(bench): log scheduled Batch TTS completion-time probe"
+            git push
+          fi
