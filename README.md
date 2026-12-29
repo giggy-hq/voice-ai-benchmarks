@@ -70,8 +70,8 @@ Measured end-to-end (`POST /v1/text-to-speech` with `Prefer: respond-async` → 
 <!-- BATCH_PROBE_START -->
 | Size Bucket | Runs | Failed | Avg Chars | p50 Wall-Clock | p95 Wall-Clock | Max | Last Run (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `<500 chars` | 5 | 0 | 167 | **4.81 s** | **8.98 s** | 9.69 s | 2026-12-28 07:49:29Z |
-| `500-1,999 chars` | 1 | 0 | 1,998 | **13.80 s** | **13.80 s** | 13.80 s | 2026-12-28 07:49:43Z |
+| `<500 chars` | 6 | 0 | 180 | **5.49 s** | **9.08 s** | 9.69 s | 2026-12-29 07:14:09Z |
+| `500-1,999 chars` | 2 | 0 | 1,998 | **10.16 s** | **13.43 s** | 13.80 s | 2026-12-29 07:14:16Z |
 | `5,000-20,000 chars` | 1 | 0 | 9,997 | **109.16 s** | **109.16 s** | 109.16 s | 2026-12-28 07:51:33Z |
 <!-- BATCH_PROBE_END -->
 
